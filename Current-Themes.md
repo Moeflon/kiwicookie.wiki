@@ -1,4 +1,9 @@
 # This is a list of all themes that are currently delivered with kiwicookie
+## Default: 'Oreo'
+Setting in config.php: `define("THEME", "oreo");`    
+**Screenshot:**        
+![Clean theme](http://f.cl.ly/items/3L420y1N123X1Y2h1H3V/Screen%20Shot%202012-08-09%20at%2019.50.15.png)  
+
 ## 'Clean'
 Setting in config.php: `define("THEME", "clean");`    
 **Screenshot:**        
