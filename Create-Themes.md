@@ -22,7 +22,7 @@ If you do however want to store the stylesheet in your themefolder, you can crea
     }
 </style>
 ```
-Now you can embed that file in your PHP file by adding this line to the header of your the file:
+Now you can embed that file in your PHP file by adding this line to the header of your file:
 `<?php include("$currentDir/lang/themes/yourthemename/style.php"); ?>`
 
 ### Statements
