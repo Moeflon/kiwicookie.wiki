@@ -1,8 +1,8 @@
 # Changing the Statements in kiwicookie
-## Step I: Determine which theme you're using.
+## Step I: Determine which theme you're using
 If you use the clean theme go to `script/lang/`, if you're using another theme go to 'script/lang/themes/' and select your theme.
 
-## Step II: Determine the language-setting you're using.
+## Step II: Determine the language-setting you're using
 If you use the Dutch language, open nl.php; If you use the English language, open en.php and if you use the both languages, open both.php.
 
 ## Step III: Changing the Privacy Statement
