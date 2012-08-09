@@ -1,1 +1,1 @@
-Welcome to the kiwicookie wiki, take a look at the pages [page]  (https://github.com/kiwiboom/kiwicookie/wiki/_pages)page for the index of this wiki.
+Welcome to the kiwicookie wiki, take a look at the pages [page]  (https://github.com/kiwiboom/kiwicookie/wiki/_pages) for the index of this wiki.
