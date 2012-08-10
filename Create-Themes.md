@@ -1,6 +1,6 @@
 # Creating themes for kiwicookie
 ## Step I: Create Folder
-Navigate to `script/lang/themes` and create a new folder. Name your folder with caution because this is going to be the name of your theme.
+Navigate to `kiwicookie/themes` and create a new folder. Name your folder with caution because this is going to be the name of your theme.
 
 ## Step II: Create Files
 You will need to create at least three files in your newly created folder.
@@ -22,10 +22,10 @@ If you do however want to store the stylesheet in your themefolder, you can crea
 </style>
 ```
 Now you can embed that file in your PHP file by adding this line to the header of your file:
-`<?php include("$currentDir/lang/themes/yourthemename/style.php"); ?>`
+`<?php include("$currentDir/themes/yourthemename/style.php"); ?>`
 
 ### Statements
-Since the last update of kiwicookie, the statements text isn't directly inserted into the theme. I've split the text up in parts and saved it in a language file so that people can easily edit the text and other translations would be easier to make. You can find the translationfiles in `script/lang/content`.
+Since the last update of kiwicookie, the statements text isn't directly inserted into the theme. I've split the text up in parts and saved it in a language file so that people can easily edit the text and other translations would be easier to make. You can find the translationfiles in `kiwicookie/lang`.
 
 You can find a snippet of the clean theme below, I think you should be smart enough to figure out that the `<?php echo VALUEHERE; ?>` parts are the bits of text you need to use in your own theme.
 
