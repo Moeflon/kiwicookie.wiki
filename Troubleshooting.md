@@ -1,4 +1,4 @@
-### We tend to describe solution of common problems here. Since our software is still very young we don't know much problems, but for the few we do you'll find a solution here. Please feel free to add your solutions to problems you've met yourself. This page will be in alphabetical order, by the name of the used tool.
+### We tend to describe solution of common problems here. Since our software is still very young we don't know much of them, but for the few we do you'll find a solution here. Please feel free to add your solutions to problems you've met yourself. This page will be in alphabetical order, by the name of the used tool.
 
 ## Installatron
 Since our script blocks browsers from getting to the website before accepting cookies installatron can't install scripts. The is easy to solve.
