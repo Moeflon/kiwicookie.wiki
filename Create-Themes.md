@@ -106,6 +106,14 @@ You can find a snippet of the clean theme below, I think you should be smart eno
 Maybe just asked yourself the question: 'but what should I use when I'm editing the 'both' version of my theme?'. The answer is simple. You just add either `NL_` or `EN_` to the beginning of the constant name.
 Here's an example: `<?php echo NL_WARNING_TITLE1; ?>`. This displays the cookiewarning title in Dutch, `<?php echo EN_WARNING_TITLE1; ?>` would display it in English. Please note that you can ONLY use these prefixed constants when you are editing the both file, using it in the template for English and Dutch will generate errors.
 
+### Agree/Decline links
+The PHP code below generates the accept and decline url. You can use these in simple a href's and other html elements that require links.
+
+Agree url: `<?php echo $current."/cookie_policy?a"; ?>`    
+Decline url: `<?php echo $current."/cookie_policy?d"; ?>`
+
+Example link: `<a href="<?php echo $current."/cookie_policy?a"; ?>"><?php echo EN_WARNING_ACCEPT; ?></a>`
+
 ### PHP Extra Constants
 Show creation date of statment: `<?php echo CHANGE_DATE; ?>`    
 Show name of webstie: `<?php echo WEB_NAME; ?>`    
