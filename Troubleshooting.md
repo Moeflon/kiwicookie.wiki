@@ -1,4 +1,4 @@
-### We tend to describe solution of common problems here. Since our software is still very young we don't know much of them, but for the few we do you'll find a solution here. Please feel free to add your solutions to problems you've met yourself. This page will be in alphabetical order, by the name of the used tool.
+### We tend to describe solution of common problems here. Since our software is still very young we don't know much of them, but for the few we do you'll find a solution here. Please feel free to add your solutions to problems you've met yourself. If you have a problem, please look at this page if it's an open [issue]  (https://github.com/kiwiboom/kiwicookie/issues/), if it's not, you can add a new [issue]  (https://github.com/kiwiboom/kiwicookie/issues/new). This page will be in alphabetical order, by the name of the used tool.
 
 ##[Apache] Excluding an URL (for example for RSS)
 For some pages you might not want the cookiewarning to appear, this is pretty easy.
