@@ -1,6 +1,6 @@
 # Changing the Statements in kiwicookie
 
-###*If you change the statements while to script is on your website you need to show kiwicookie again so that everybody has the opportunity to decline your privacy statement, we'll add a tutorial for this later on*
+###*If you change the statements while to script is on your website you need to show kiwicookie again so that everybody has the opportunity to decline your privacy and/or cookie statement, we'll add a tutorial for this later on*
 
 ## Step I: Determine the language-setting you're using
 Go to `kiwicookie/lang/`. If you use the Dutch language, open nl.php; If you use the English language open en.php and if you use both languages, first open nl.php and after doing the steps below open en.php.
