@@ -17,10 +17,10 @@ Since our script blocks browsers from getting to the website before accepting co
 
 ## [Apache] No cookiewarning when using Joomla!.
 * Open the `.htaccess` of your Joomla! installation
-* Behind the Read this completely if you choose to use this file, add the following 
-`RewriteEngine On
-# Condition
-RewriteCond %{HTTP_COOKIE} !kiwicookie=kiwicookieVal [NC]
-# Just display cookie page, php will handle rest
-RewriteRule kiwicookie/cookie.php [L]`
+* Behind the `Read this completely if you choose to use this file`-warning , add the following 
+`RewriteEngine On`
+`# Condition`
+`RewriteCond %{HTTP_COOKIE} !kiwicookie=kiwicookieVal [NC]`
+`# Just display cookie page, php will handle rest`
+`RewriteRule kiwicookie/cookie.php [L]`
 * If you use Joomla! in a subfolder, `change RewriteRule kiwicookie/cookie.php [L]` in `./RewriteRule kiwicookie/cookie.php [L].`
