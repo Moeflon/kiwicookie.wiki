@@ -21,6 +21,9 @@ Since our script blocks browsers from getting to the website before accepting co
 `RewriteEngine On`
 `# Condition`
 `RewriteCond %{HTTP_COOKIE} !kiwicookie=kiwicookieVal [NC]`
+
 `# Just display cookie page, php will handle rest`
+
 `RewriteRule kiwicookie/cookie.php [L]`
+
 * If you use Joomla! in a subfolder, `change RewriteRule kiwicookie/cookie.php [L]` in `./RewriteRule kiwicookie/cookie.php [L].`
