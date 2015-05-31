@@ -3,7 +3,7 @@ We tend to describe solution of common problems here. Since our software is stil
 ##[Apache] Excluding an URL (for example for RSS)
 For some pages you might not want the cookiewarning to appear, this is pretty easy.
 
-**Warning, before excluding a page you want to make sure it doesn't use cookies, analyzing software or anything where a implicit consent is an obligation.**
+**Warning, before excluding a page you want to make sure it doesn't use cookies, analyzing software or anything where consent is an obligation.**
 * Open the .htaccess file on your website
 * Paste `RewriteCond %{REQUEST_URI} !^/XYZ` just after `RewriteCond %{HTTP_COOKIE} !kiwicookie=kiwicookieVal [NC]` and replace XYZ with the (internal) path of the URL.*
 
